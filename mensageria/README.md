@@ -5,7 +5,7 @@ Autora: Kezia de Aguiar Albuquerque
 
 Comunicação assíncrona com fila compatível com o Amazon SQS: um **produtor** publica 20 pedidos de guia de transporte do Rota Vital (e um pedido inválido), e **consumidores** retiram cada mensagem, geram a guia e só então apagam a mensagem da fila.
 
-- **Vídeo (até 3 min):** COLOCAR O LINK AQUI
+- **Vídeo (até 3 min):** https://youtu.be/p0K5pfI66Z8
 - **Evidências:** pasta [`evidencias/`](evidencias/)
 
 ## Caminho escolhido
