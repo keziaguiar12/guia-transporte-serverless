@@ -5,6 +5,8 @@ Autora: Kezia de Aguiar Albuquerque
 
 Função serverless que recebe uma requisição do Rota Vital e devolve a **guia de transporte** das bolsas. Ela é acionada de dois jeitos: por um **evento** no formato do API Gateway (`sam local invoke`) e por **HTTP** (`sam local start-api` + `curl`).
 
+> **Atividade individual 2 (Mensageria):** está na pasta [`mensageria/`](mensageria/), com README, código e evidências próprios.
+
 - **Vídeo (até 3 min):** https://youtu.be/RZh0mmXgpZw
 - **Evidências:** pasta [`evidencias/`](evidencias/)
 
